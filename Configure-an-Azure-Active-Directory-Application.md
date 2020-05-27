@@ -21,7 +21,7 @@
    - click the **Add a permission** button and then,
    - Ensure that the **Microsoft APIs** tab is selected
    - In the *Commonly used Microsoft APIs* section, click on **Microsoft Graph**
-   - In the **Delegated permissions** section, ensure that the right permissions are checked: **Presence.Read, Presence.Read.All, User.Read, User.Read.All**. Use the search box if necessary. It should look like this
+   - In the **Delegated permissions** section, ensure that the right permissions are checked: **Presence.Read, User.Read**. Use the search box if necessary. It should look like this
 
    ![Api Permissions](https://github.com/isaacrlevin/PresenceLight/raw/master/static/api-perms.png)
 

@@ -23,11 +23,11 @@
    - In the *Commonly used Microsoft APIs* section, click on **Microsoft Graph**
    - In the **Delegated permissions** section, ensure that the right permissions are checked: **Presence.Read, User.Read**. Use the search box if necessary. It should look like this
 
-   ![Api Permissions](https://github.com/isaacrlevin/PresenceLight/raw/master/static/api-perms.png)
+   ![Api Permissions](https://github.com/isaacrlevin/PresenceLight/raw/main/static/api-perms.png)
 
 
 #### Configure the code to use your application's coordinates
 
 1. Collect the Application ID and Tenant ID from your newly created App
 
-   ![Ids](https://github.com/isaacrlevin/PresenceLight/raw/master/static/id.png)
+   ![Ids](https://github.com/isaacrlevin/PresenceLight/raw/main/static/id.png)

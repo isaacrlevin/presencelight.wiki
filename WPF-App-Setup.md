@@ -4,8 +4,7 @@
 
 In order for the desktop app to work, you need to be running Windows 10, version 1903 (19H1), as well as provide the following steps.
 
-- Enable [side-loading apps in Windows 10](https://docs.microsoft.com/en-us/windows/application-management/sideload-apps-in-windows-10)
-- Install App via the Nightly Build Link at the top of this page
+- Install App via the desired build link on the [README](https://github.com/isaacrlevin/PresenceLight)
 - Hue Only- Obtain the IP Address for your Phillips Hue Bridge
 - LIFX Only - Obtain a LIFX Developer Token from [here](https://cloud.lifx.com/settings)
 

@@ -1,1 +1,1 @@
-You can now run PresenceLight inside a container
+Moved to https://github.com/isaacrlevin/presencelight/blob/main/docs/web-README.md

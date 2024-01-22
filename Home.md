@@ -1,1 +1,1 @@
-Welcome to the PresenceLight wiki!
+All docs moved to https://github.com/isaacrlevin/presencelight/tree/main/docs
